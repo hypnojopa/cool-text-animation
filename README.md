@@ -8,7 +8,7 @@ $ rustc animation.rs
 ```
 2. Запустить😂
 ```shell
-$ ./animation "Tekst s krutim soderzimim"
+$ ./animation "Текст с крутым содержимым"
 ```
 3. Всё😂😂😂😂😂
 4. Наслаждаться увиденным
